@@ -1,0 +1,14 @@
+third-party components in this package
+
+- `usb/efi/penguin/amidewin.efi`
+  ami dmi editor utility (amideefi x64 efi), redistributed for
+  compatibility with ami aptio firmware. sha256 matches the amidEEFIx64.efi
+  shipped in lenovo thinkcentre bios package s03jy71usa. all rights remain
+  with their owners.
+
+- `usb/efi/penguin/shell.efi`
+  edk ii uefi shell (bsd-2-clause-patent license, tianocore). source is
+  available from the upstream edk2 project.
+
+the penguinpaste launcher (`source/launcher.c`) and flasher script are part of
+the penguinpaste project.
